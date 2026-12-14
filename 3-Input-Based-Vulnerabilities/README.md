@@ -28,7 +28,6 @@ This section covers vulnerabilities arising from insufficient validation of user
 | Attribute | Value |
 | :--- | :--- |
 | Severity | Medium |
-| CVSS v3.1 | 6.1 |
 | CWE | CWE-79: Cross-Site Scripting |
 | Status | Open — pending remediation |
 
@@ -43,7 +42,6 @@ This section covers vulnerabilities arising from insufficient validation of user
 | Attribute | Value |
 | :--- | :--- |
 | Severity | High |
-| CVSS v3.1 | 8.0 |
 | CWE | CWE-79: Cross-Site Scripting |
 | Status | Open — pending remediation |
 
@@ -57,7 +55,6 @@ This section covers vulnerabilities arising from insufficient validation of user
 | Attribute | Value |
 | :--- | :--- |
 | Severity | Medium |
-| CVSS v3.1 | 6.5 |
 | CWE | CWE-352: Cross-Site Request Forgery |
 | Status | Open — pending remediation |
 
@@ -71,7 +68,6 @@ This section covers vulnerabilities arising from insufficient validation of user
 | Attribute | Value |
 | :--- | :--- |
 | Severity | High |
-| CVSS v3.1 | 8.0 |
 | CWE | CWE-434: Unrestricted Upload of File with Dangerous Type |
 | Status | Open — pending remediation |
 
