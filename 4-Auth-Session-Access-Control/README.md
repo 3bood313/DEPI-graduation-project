@@ -6,7 +6,6 @@ This section covers findings related to authentication and session management me
 | Attribute | Value |
 | :--- | :--- |
 | Severity | Critical |
-| CVSS v3.1  | 9.4 |
 | CWE | CWE-347: Improper Verification of Cryptographic Signature |
 | Status | Open — pending remediation |
 
@@ -20,7 +19,6 @@ This section covers findings related to authentication and session management me
 | Attribute | Value |
 | :--- | :--- |
 | Severity | High |
-| CVSS v3.1  | 7.5 |
 | CWE | CWE-639: Authorization Bypass Through User-Controlled Key |
 | Status | Open — pending remediation |
 
@@ -34,7 +32,6 @@ This section covers findings related to authentication and session management me
 | Attribute | Value |
 | :--- | :--- |
 | Severity | Low |
-| CVSS v3.1 | 5.3 |
 | CWE | CWE-200: Exposure of Sensitive Information |
 | Status | Open — pending remediation |
 
@@ -61,7 +58,6 @@ This section covers findings related to authentication and session management me
 | Attribute | Value |
 | :--- | :--- |
 | Severity | Medium |
-| CVSS v3.1 | 6.5 |
 | CWE | CWE-840: Business Logic Errors |
 | Status | Open — pending remediation |
 
