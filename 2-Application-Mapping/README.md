@@ -3,14 +3,23 @@
 ## 2.1 Application Map
 
 Burp Suite's Spider and manual Site Map construction (browsing the entire application with the proxy enabled) were used to build a complete map of the application's routes and API endpoints. Key discovered paths include:
+
 •	/#/login , /#/register , /#/forgot-password — authentication pages.
+
 •	/rest/user/login — the login endpoint (POST).
+
 •	/api/Users/ — user management via the REST API.
+
 •	/rest/products/search?q= — the product search function.
+
 •	/#/basket and /rest/basket/{id} — the shopping basket.
+
 •	/rest/user/whoami — current session information.
+
 •	/#/complain and /file-upload — complaint submission and file uploads.
+
 •	/ftp/ and /encryptionkeys/ — exposed file paths.
+
 •	/main.js — the main front-end JavaScript bundle (contains hidden routes).
 
 ## 2.2 Request and Response Analysis
